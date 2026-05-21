@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Salma Mazroua — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="Style.css"/>
+<script src="MainJs.js" defer></script>
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- BG Blobs -->
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">SM ✦</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div id="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">✨ Open to opportunities</div>
+    <h1 class="hero-name">
+      Salma<br><span>Mazroua.</span>
+    </h1>
+    <div class="hero-typing-wrap">
+      I build <span id="typed"></span><span id="cursor-blink">|</span>
+    </div>
+    <p class="hero-desc">
+      AI & Computer Science student passionate about creating beautiful, functional web experiences — from interactive Just beautiful layouts to Fully functional applications.
+    </p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+      <a href="#contact" class="btn btn-outline">Get in touch →</a>
+      <a href="mailto:salmahusseinn746@gmail.com" class="btn btn-outline">✉ Email me</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-dot"></div>
+    <div class="hero-scroll-dot"></div>
+    <div class="hero-scroll-dot"></div>
+    scroll
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sec-label">Who I am</div>
+  <h2 class="sec-title fade-in">About Me 💜</h2>
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items:start;" class="fade-in">
+    <div>
+      <p style="color:var(--text2); margin-bottom:1rem;">
+        I'm a motivated AI & Computer Science student at Menofia National University, specializing in IoT and Big Data Analysis. I love turning ideas into pixel-perfect, responsive web experiences.
+      </p>
+      <p style="color:var(--text2); margin-bottom:1rem;">
+        Beyond code, I'm someone who like to create and learn something new every day. I'm a team leader, AIESEC member, and someone who's collaborated with people from Poland, India, Italy, Pakistan, Japan, Tunisia, Morocco, and England — multicultural connection is my superpower 🌍
+      </p>
+      <p style="color:var(--text2);">
+        Currently a Full-Stack developer at Smart Galaxy Solutions, and leveling up my .NET backend skills at Route Academy.
+      </p>
+      <div class="lang-row">
+        <div class="lang-badge">�🇬 Arabic <span class="lang-level">Native</span></div>
+        <div class="lang-badge">🇬🇧 English <span class="lang-level">B2 — IELTS 6.5</span></div>
+        <div class="lang-badge">🇫🇷 French <span class="lang-level">A1</span></div>
+        <div class="lang-badge">🇩🇪 German <span class="lang-level">A1</span></div>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:1rem;">
+      <div class="skill-card" style="--accent-c: rgba(52,211,153,0.4);">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-family:var(--display); font-weight:700;">🎓 Education</span>
+          <span style="color:var(--accent3); font-size:0.8rem;">2023 → 2027</span>
+        </div>
+        <p style="color:var(--text2); font-size:0.85rem; margin-top:0.4rem;">BSc AI & Computer Science · Menofia National University · IoT & Big Data Major</p>
+      </div>
+      <div class="skill-card" style="--accent-c: rgba(192,132,252,0.4);">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-family:var(--display); font-weight:700;">💼 Currently at</span>
+          <span style="color:var(--accent1); font-size:0.8rem;">2025 → Present</span>
+        </div>
+        <p style="color:var(--text2); font-size:0.85rem; margin-top:0.4rem;">Front-End & Full-Stack Developer · Smart Galaxy Solutions · Alexandria, Egypt</p>
+      </div>
+      <div class="skill-card" style="--accent-c: rgba(244,114,182,0.4);">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-family:var(--display); font-weight:700;">📍 Location</span>
+        </div>
+        <p style="color:var(--text2); font-size:0.85rem; margin-top:0.4rem;">Cairo, Egypt — open to remote & international opportunities worldwide</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="sec-label">What I know</div>
+  <h2 class="sec-title fade-in">Skills 🛠️</h2>
+  <p class="sec-sub fade-in">A mix of technical craftsmanship and people-powered superpowers.</p>
+  <div class="skills-grid">
+    <div class="skill-card fade-in" style="--accent-c: rgba(244,114,182,0.4);">
+      <div class="skill-card-icon">🌐</div>
+      <h3>Front-End Development</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span>
+        <span class="skill-tag">JavaScript</span><span class="skill-tag">Bootstrap</span>
+        <span class="skill-tag">jQuery</span><span class="skill-tag">Ajax</span>
+        <span class="skill-tag">ASP.NET MVC</span><span class="skill-tag">Web API</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in" style="--accent-c: rgba(96,165,250,0.4);">
+      <div class="skill-card-icon">⚙️</div>
+      <h3>Back-End & Databases</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">C#</span><span class="skill-tag">ASP.NET Core</span>
+        <span class="skill-tag">SQL Server</span><span class="skill-tag">Entity Framework</span>
+        <span class="skill-tag">LINQ</span><span class="skill-tag">OOP</span>
+        <span class="skill-tag">Design Patterns</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in" style="--accent-c: rgba(192,132,252,0.4);">
+      <div class="skill-card-icon">🎨</div>
+      <h3>UI/UX Design</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Figma</span><span class="skill-tag">Prototyping</span>
+        <span class="skill-tag">Wireframing</span><span class="skill-tag">Responsive Design</span>
+        <span class="skill-tag">Photoshop CC</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in" style="--accent-c: rgba(52,211,153,0.4);">
+      <div class="skill-card-icon">📱</div>
+      <h3>Mobile & IoT</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Flutter</span><span class="skill-tag">Dart</span>
+        <span class="skill-tag">IoT Dev</span><span class="skill-tag">Big Data</span>
+        <span class="skill-tag">Azure DevOps</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in" style="--accent-c: rgba(251,191,36,0.4);">
+      <div class="skill-card-icon">🤝</div>
+      <h3>Soft Skills</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Leadership</span><span class="skill-tag">Teamwork</span>
+        <span class="skill-tag">Cross-cultural Comm.</span>
+        <span class="skill-tag">Problem-Solving</span>
+        <span class="skill-tag">Time Management</span>
+        <span class="skill-tag">Fast Learner</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in" style="--accent-c: rgba(244,114,182,0.4);">
+      <div class="skill-card-icon">🌐</div>
+      <h3>Tools & Platforms</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Git & GitHub</span><span class="skill-tag">VS Code</span>
+        <span class="skill-tag">Microsoft Office</span>
+        <span class="skill-tag">Google Workspace</span>
+        <span class="skill-tag">Azure DevOps</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="sec-label">What I've built</div>
+  <h2 class="sec-title fade-in">Projects ✨</h2>
+  <p class="sec-sub fade-in">A selection of Fullstack, frontend, UI/UX, and mobile work.</p>
+  <div class="projects-grid">
+
+     <div class="project-card fade-in">
+      <div class="project-thumb" style="background: linear-gradient(135deg, #0f2a3a, #1a4a6b);">
+        <img src="Wilde.png">
+      </div>
+      <div class="project-body">
+        <span class="project-badge badge-flutter">Fullstack</span>
+        <h3>Wilde Clothing Brand</h3>
+        <p>About
+ASP.NET Core MVC + SQL server+ Razor Views Brand: WILDE — leopard grunge, burgundy & black, fierce female fashion Features: Storefront, cart, auth, checkout with email sim, order history, full admin dashboard</p>
+        <div class="project-tech">
+            <span class="tech-tag">ASP .NET</span><span class="tech-tag">C#</span>
+          <span class="tech-tag">SQL server</span>  <span class="tech-tag">Razor</span>           
+        </div>
+      </div>
+      <div class="project-card-link-row">
+        <a href="https://github.com/Salma-Mazroua/Lash-boutique.git" class="card-link"><span class="card-link-icon">🔗</span> Live Demo</a>
+        <a href="https://github.com/Salma-Mazroua" target="_blank" class="card-link"><span class="card-link-icon">🐙</span> GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-thumb" style="background: linear-gradient(135deg, #1a1030, #2d1b4e);">
+        <img src="m.png" >
+      </div>
+      <div class="project-body">
+        <span class="project-badge badge-fe">Frontend</span> <span class="project-badge badge-fe">AI</span>
+        <h3>Mecedece-benz-300sl</h3>
+        <p>Cross-browser web interfaces built with modern HTML5, CSS3, JavaScript, Python.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span><span class="tech-tag">Python</span>         
+        </div>
+      </div>
+      <div class="project-card-link-row">
+        <a href="https://salma-mazroua.github.io/Mecedece-benz-300sl/" class="card-link"><span class="card-link-icon">🔗</span> Live Demo</a>
+        <a href="https://github.com/Salma-Mazroua" target="_blank" class="card-link"><span class="card-link-icon">🐙</span> GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-thumb" style="background: linear-gradient(135deg, #0f2a3a, #1a4a6b);">
+        <img src="Resort.png" >
+      </div>
+      <div class="project-body">
+        <span class="project-badge badge-flutter">Frontend</span>
+        <h3>Resort Website</h3>
+        <p>Cross-browser web interfaces built with modern HTML5, CSS3, JavaScript.</p>
+        <div class="project-tech">
+            <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span>         
+        </div>
+      </div>
+      <div class="project-card-link-row">
+        <a href="https://github.com/Salma-Mazroua/Resort-website.git" class="card-link"><span class="card-link-icon">🔗</span> Live Demo</a>
+        <a href="https://github.com/Salma-Mazroua" target="_blank" class="card-link"><span class="card-link-icon">🐙</span> GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-thumb" style="background: linear-gradient(135deg, #2a0f30, #4e1b4e);">🎨</div>
+      <div class="project-body">
+        <span class="project-badge badge-ui">UI/UX</span>
+        <h3>Bookish mobile app</a></h3>
+        <p>User interface designs and interactive prototypes in Figma. Competed in a university UI/UX competition — and won 2nd place! 🏆</p>
+        <div class="project-tech">
+          <span class="tech-tag">Figma</span><span class="tech-tag">Prototyping</span>
+          <span class="tech-tag">Wireframing</span><span class="tech-tag">Photoshop</span>
+        </div>
+      </div>
+      <div class="project-card-link-row">
+        <a href="https://www.figma.com/proto/fESUhoDc08QIKUajVNsz3z/Boookish?node-id=168-8&p=f&t=wDRueuLZiQLQJ13E-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=425%3A197" target="_blank" class="card-link"><span class="card-link-icon">🔗</span> Figma</a>
+        <a href="https://github.com/Salma-Mazroua" target="_blank" class="card-link"><span class="card-link-icon">🐙</span> GitHub</a>
+      </div>
+    </div>
+ 
+     <div class="project-card fade-in">
+      <div class="project-thumb" style="background: linear-gradient(135deg, #0f2a3a, #1a4a6b);">
+        <img src="lash.png">
+      </div>
+      <div class="project-body">
+        <span class="project-badge badge-flutter">Frontend</span>
+        <h3>Lash Boutique</h3>
+        <p>Cross-browser Accessories brand website built with modern HTML5, CSS3.</p>
+        <div class="project-tech">
+            <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span>         
+        </div>
+      </div>
+      <div class="project-card-link-row">
+        <a href="https://salma-mazroua.github.io/Lash-boutique/" class="card-link"><span class="card-link-icon">🔗</span> Live Demo</a>
+        <a href="https://github.com/Salma-Mazroua" target="_blank" class="card-link"><span class="card-link-icon">🐙</span> GitHub</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="sec-label">My journey</div>
+  <h2 class="sec-title fade-in">Experience & Education 🚀</h2>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:3rem;" class="fade-in">
+    <div>
+      <h3 style="font-family:var(--display); color:var(--accent1); margin-bottom:1.5rem; font-size:1rem; text-transform:uppercase; letter-spacing:0.08em;">Work</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--accent2); box-shadow: 0 0 10px var(--accent2);"></div>
+          <div class="tl-date">May 2025 – Present</div>
+          <div class="tl-role">Front-End & Full-Stack Developer</div>
+          <div class="tl-org">Smart Galaxy Solutions · Alexandria, Egypt</div>
+          <ul class="tl-desc" style="padding-left:1.1rem;">
+            <li>Developing real-world web projects in a fast-paced environment</li>
+            <li>Collaborating on technical problem-solving and workflow improvements</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--accent3); box-shadow: 0 0 10px var(--accent3);"></div>
+          <div class="tl-date">Sep 2023 – Feb 2025</div>
+          <div class="tl-role">Team Leader</div>
+          <div class="tl-org">Life Makers · Menofia, Egypt</div>
+          <ul class="tl-desc" style="padding-left:1.1rem;">
+            <li>Led a team of 7 to implement social initiatives</li>
+            <li>Organized reporting and team meetings</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--accent5); box-shadow: 0 0 10px var(--accent5);"></div>
+          <div class="tl-date">Jul – Oct 2024</div>
+          <div class="tl-role">IoT Track Intern</div>
+          <div class="tl-org">ITI (Information Technology Institute) · Menofia</div>
+          <ul class="tl-desc" style="padding-left:1.1rem;">
+            <li>Hands-on experience in IoT applications and development</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--accent4); box-shadow: 0 0 10px var(--accent4);"></div>
+          <div class="tl-date">Aug 2024 – Jan 2025</div>
+          <div class="tl-role">Member</div>
+          <div class="tl-org">AIESEC in Menofia</div>
+          <ul class="tl-desc" style="padding-left:1.1rem;">
+            <li>International interviews & cross-cultural communication</li>
+            <li>Collaborators from 8+ countries</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-family:var(--display); color:var(--accent1); margin-bottom:1.5rem; font-size:1rem; text-transform:uppercase; letter-spacing:0.08em;">Education & Training</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2023 – 2027 (Expected)</div>
+          <div class="tl-role">BSc in AI & Computer Science</div>
+          <div class="tl-org">Menofia National University</div>
+          <p class="tl-desc">Major: Internet of Things & Big Data Analysis</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--accent3); box-shadow:0 0 10px var(--accent3);"></div>
+          <div class="tl-date">April 2026 – Present (6-month)</div>
+          <div class="tl-role">Full Backend .NET Developer Track</div>
+          <div class="tl-org">Route Academy · Online</div>
+          <p class="tl-desc">C#, ASP.NET Core, SQL Server, EF, Design Patterns, Azure DevOps</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--accent2); box-shadow:0 0 10px var(--accent2);"></div>
+          <div class="tl-date">Jun – Sep 2019</div>
+          <div class="tl-role">Full Front-End .NET Developer Track</div>
+          <div class="tl-org">YAT Learning Solutions · Tanta, Egypt</div>
+          <p class="tl-desc">HTML5, CSS, JavaScript, Ajax, jQuery, Bootstrap, UI/UX — certified by Microsoft, Cisco, Oracle</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="sec-label">My credentials</div>
+  <h2 class="sec-title fade-in">Certifications 🏆</h2>
+  <p class="sec-sub fade-in">Continuous learning is the name of the game.</p>
+  <div class="certs-grid">
+    <div class="cert-card">
+      <div class="cert-icon">🎓</div>
+      <div>
+        <h4>Front End Developer Track</h4>
+        <p>Udacity</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🤖</div>
+      <div>
+        <h4>AI Career Essentials (AICE)</h4>
+        <p>ALX</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🌐</div>
+      <div>
+        <h4>Professional Diploma in Web Design</h4>
+        <p>YAT (87 hours) — HTML5, CSS, JS, jQuery, Bootstrap, Photoshop</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">💻</div>
+      <div>
+        <h4>Professional Diploma in Web Development</h4>
+        <p>YAT (66 hours)</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🔒</div>
+      <div>
+        <h4>IEEE Cyber Security Certification</h4>
+        <p>IEEE Program</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🌍</div>
+      <div>
+        <h4>AIESEC Certificate of Appreciation</h4>
+        <p>International cross-cultural collaboration</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">📡</div>
+      <div>
+        <h4>ITI Platform Certificates</h4>
+        <p>HTML & CSS, JavaScript, Custom Events, IoT Application Dev (36h each)</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🏅</div>
+      <div>
+        <h4>IELTS — Score 6.5</h4>
+        <p>B2 English Proficiency</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="sec-label">Say hello</div>
+  <h2 class="sec-title fade-in">Contact Me 💌</h2>
+  <div class="contact-grid fade-in">
+    <div class="contact-info">
+      <h3>Let's work together!</h3>
+      <p>Whether it's a project, an opportunity, or just a hello — my inbox is always open. I'm especially excited about Full-Stack roles and international collaborations.</p>
+      <div class="contact-links">
+        <a href="mailto:salmahusseinn746@gmail.com" class="contact-link">
+          <div class="contact-link-icon">✉️</div>
+          salmahusseinn746@gmail.com
+        </a>
+        <a href="tel:+201094316786" class="contact-link">
+          <div class="contact-link-icon">📞</div>
+          +20 109 431 6786
+        </a>
+        <a href="https://www.linkedin.com/in/salma-mazroa-917849296/" target="_blank" class="contact-link">
+          <div class="contact-link-icon">💼</div>
+          LinkedIn — Salma Mazroua
+        </a>
+        <a href="https://github.com/Salma-Mazroua" target="_blank" class="contact-link">
+          <div class="contact-link-icon">🐙</div>
+          GitHub — Salma-Mazroua
+        </a>
+        <div class="contact-link" style="cursor:default;">
+          <div class="contact-link-icon">📍</div>
+          Cairo, Egypt
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Made with 💜 by <span>Salma Mazroua</span> · AI & CS Student · Cairo, Egypt</p>
+  <p style="margin-top:0.35rem;">© 2026 — All rights reserved</p>
+</footer>
+
+</body>
+</html>
