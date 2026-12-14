@@ -4,10 +4,11 @@
 
   /* === TYPING === */
   const phrases = [   
-    'full-stack apps 🚀',
-    'beautiful UIs ✨',
-    'IoT solutions 📡',    
-    'responsive layouts 🌐',
+    'full-stack .NET apps 🚀',
+    'ERP & business systems 📊',
+    'REST APIs ⚙️',
+    'Blazor UIs ✨',
+    'IoT solutions 📡',
   ];
   let pi = 0, ci = 0, deleting = false;
   const typedEl = document.getElementById('typed');
